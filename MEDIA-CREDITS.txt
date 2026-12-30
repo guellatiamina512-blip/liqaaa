@@ -1,0 +1,13 @@
+Liqa DZ — Large-screen footage
+Illustrative stock footage, not Liqa members, endorsements or live application footage.
+Each source was excerpted, color-adjusted and integrated into the interface without an audio track.
+
+01-hero.mp4 — Ivan S — https://www.pexels.com/video/people-planning-at-a-meeting-8125935/
+02-call.mp4 — Kampus Production — https://www.pexels.com/video/people-talking-in-a-video-call-8632776/
+03-login.mp4 — Kampus Production — https://www.pexels.com/video/people-on-a-video-call-at-the-office-8632781/
+04-workspace.mp4 — Yan Krukau — https://www.pexels.com/video/people-working-together-while-using-laptop-7792333/
+Pexels License: https://www.pexels.com/license/
+Pexels Terms: https://www.pexels.com/terms-of-service/
+The small specialty clips are unchanged Liqa Studio assets.
+
+Static fallbacks under public/film/stills are the original stills from the delivered Liqa DZ v7 application (public/film/0.jpg through 8.jpg). No new video/audio assets.

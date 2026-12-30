@@ -1,0 +1,13 @@
+لقاء DZ — مدخل Render Free، نسخة CF2
+1. فك الضغط. أنشئ مستودع GitHub خاص جديد وفارغ، مثلاً liqa-render-free. ارفع محتوى هذا المجلد وليس ملف ZIP.
+شغّل PUSH-GITHUB.cmd بنقرتين والصق رابط HTTPS لمستودعك الجديد الخاص والفارغ عند طلبه.
+2. Render > New > Web Service (لا Blueprint). اربط مستودع liqa-render-free الجديد فقط.
+Name: liqa-render-free (أو اسم متاح)
+Runtime: Node
+Build Command: npm install
+Start Command: npm start
+Instance Type: Free ($0)، لا تختر Starter ولا تضف أي قاعدة بيانات أو قرص أو بطاقة دفع.
+Health Check Path: /gateway-health
+3. بعد النشر افتح الرابط onrender.com ثم /healthz. نتوقع CF2 و database:true. /owner نفس الكود القوي السابق.
+الخادم والبيانات في Worker الأصلي. لا تعديل له ولا لفنجالي. يلزم تسجيل الدخول من جديد بسبب اختلاف النطاق.
+خطة Render Free تتوقف مؤقتًا بعد 15 دقيقة بلا زيارات؛ الاستيقاظ قد يستغرق دقيقة. الخدمة المجانية ليست للنشر التجاري العام. إذا طلبت بطاقة لا تدخلها. Google غير مفعّل؛ المكالمة عبر شبكتين تحتاج تجربة. قد تكون حدود الطلبات مشتركة في المدخل، استخدمه لتجربة صغيرة فقط.
